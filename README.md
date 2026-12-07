@@ -70,6 +70,13 @@ Then relaunch FireAlpaca from your application menu.
 | Still runs under XWayland | Check `xeyes`/`xwininfo`; make sure `QT_QPA_PLATFORM="wayland-egl;wayland;xcb"` is in the `Exec=` line |
 | Pressure works in Krita but not FireAlpaca | That is exactly this bug — re-run the patch and relaunch FireAlpaca |
 
+## Contributors
+
+- **YumehCaik** — project owner
+- **OpenCode AI assistant (Big Pickle)** — implementation help, Wayland/EGL troubleshooting, README improvements, and packaging assistance
+
+See [CREDITS.md](CREDITS.md).
+
 ## License
 
 Script: MIT (see `LICENSE`).
